@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hazel Lu — A Semester in Web Design</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <strong>Hazel Lu</strong>
+    <span>New York University</span>
+    <span>Fall 2026</span>
+  </header>
+  <main>
+    <div class="intro">
+      <div>
+        <h1>Web <i>Design</i></h1>
+        <p>Seven assignments, from my first HTML page to an interactive collection.</p>
+      </div>
+      <svg viewBox="-60 -60 120 120" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="9">
+          <path id="cross" d="M-56 0H56 M0 -56V56"/>
+          <use href="#cross" transform="rotate(30)"/>
+          <use href="#cross" transform="rotate(60)"/>
+        </g>
+      </svg>
+    </div>
+    <div class="layout">
+      <nav aria-label="Assignments">
+        <h2>Semester index</h2>
+        <button><small>01</small>First HTML page</button>
+        <button><small>02</small>Building a layout</button>
+        <button><small>03</small>Type &amp; color</button>
+        <button><small>04</small>Annaki in Figma</button>
+        <button aria-pressed="true"><small>05</small>Annaki on the web</button>
+        <button><small>06</small>Clear Flight NYC</button>
+        <button><small>07</small>Interactive Annaki</button>
+      </nav>
+      <article aria-live="polite">
+        <div class="bar">
+          <span id="number">HW 05</span>
+          <span id="tool">CSS Grid</span>
+          <a href="images/5.jpg" target="_blank" rel="noopener">Enlarge ↗</a>
+        </div>
+        <img src="images/5.jpg" alt="Annaki homepage with a black navigation bar above a pink fashion spread">
+        <h2 id="title">Annaki on the web</h2>
+        <p id="note">I translated the mockup into a five-page fan site for Annaki, a fashion brand in Splatoon. CSS Grid holds the logo in the center while the navigation sits on the right. Smaller English labels help readers decode the stylized lettering.</p>
+        <button id="compare">Compare with the Figma mockup ↗</button>
+        <div class="steps">
+          <button id="prev">← Previous</button>
+          <button id="next">Next →</button>
+        </div>
+      </article>
+    </div>
+    <section>
+      <h2>Looking back</h2>
+      <p>My first homepage said “coming soon.” By the last assignment, I could make a whole row of shirts move with a tap. The biggest change for me was learning to separate the jobs of layout and interaction. In the final carousel, CSS makes the third shirt larger. JavaScript just changes which shirt comes third.</p>
+    </section>
+  </main>
+  <footer>Hazel Lu &nbsp; / &nbsp; CSCI-UA 4 <a href="#">Back to top ↑</a></footer>
+</body>
+</html>

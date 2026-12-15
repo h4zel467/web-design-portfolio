@@ -1,0 +1,83 @@
+/* Semester masthead */
+* { box-sizing: border-box; }
+body {
+  margin: auto;
+  width: 89%;
+  max-width: 1260px;
+  background: #f8f7f1;
+  color: #171818;
+  font: 17px/1.5 Arial, sans-serif;
+  --blue: #263fe0;
+}
+header, footer, .intro, .bar, .steps {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header, footer { padding: 19px 0; }
+header { border-bottom: 2px solid; gap: 24px; }
+strong { margin-right: auto; font-size: 23px; letter-spacing: -.05em; }
+header span, footer, .bar, nav h2, small {
+  font: bold 13px/1.4 monospace;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+.intro { padding: 3.6vw 0; }
+h1, h2, p { margin: 0; }
+h1 { font-size: min(10.2vw, 149px); letter-spacing: -.087em; line-height: .98; }
+i { font-family: Georgia, serif; font-weight: normal; color: var(--blue); letter-spacing: -.075em; }
+svg { width: 12%; color: var(--blue); transform: rotate(12deg); }
+.intro p { margin-top: 16px; font-size: clamp(16px, 1.45vw, 21px); }
+
+/* Index and assignment viewer */
+.layout, section { display: grid; grid-template-columns: 31% 1fr; gap: 5%; }
+button, a { color: inherit; cursor: pointer; }
+button { font: inherit; border: 0; padding: 0; background: none; }
+button:hover, a:hover { color: var(--blue); }
+a { text-underline-offset: 4px; }
+nav h2, .bar { height: 44px; border-top: 2px solid; padding-top: 12px; }
+nav button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  border-top: 1px solid #b7b7b3;
+  padding: 19px 8px;
+  text-align: left;
+  font-size: clamp(17px, 1.65vw, 25px);
+  letter-spacing: -.04em;
+}
+nav button:last-child { border-bottom: 1px solid #b7b7b3; }
+small { width: 15%; }
+nav [aria-pressed="true"] { background: var(--blue); color: white; padding-left: 14px; }
+nav [aria-pressed="true"]::after { content: "→"; margin-left: auto; }
+.bar { padding: 0; gap: 18px; }
+#number { color: var(--blue); }
+.bar a { margin-left: auto; text-decoration: none; }
+article, nav { min-width: 0; }
+img { width: 100%; aspect-ratio: 32/19; object-fit: cover; display: block; border: 1px solid #ccc; }
+article h2, section h2 { font-size: clamp(29px, 3vw, 46px); letter-spacing: -.055em; line-height: 1.1; }
+article h2 { margin: 24px 0 12px; }
+article p, section p { max-width: 65ch; line-height: 1.6; }
+#compare { color: var(--blue); margin-top: 14px; text-decoration: underline; text-underline-offset: 4px; }
+.steps { margin-top: 22px; border-top: 1px solid #b7b7b3; }
+.steps button { padding: 14px 0; font-weight: bold; }
+section { margin-top: 60px; border-top: 2px solid; padding: 42px 0; }
+section p { font: 24px/1.45 Georgia, serif; }
+footer { border-top: 1px solid; }
+
+/* Compact numbered index keeps the preview close on phones. */
+@media (max-width: 760px) {
+  header span:first-of-type, svg { display: none; }
+  .intro { padding: 36px 0; }
+  h1 { font-size: 16vw; }
+  .layout, section { display: block; }
+  nav { display: grid; grid-template-columns: repeat(7, 1fr); margin-bottom: 20px; }
+  nav h2 { grid-column: 1/-1; }
+  nav button, nav [aria-pressed="true"] { padding: 0; height: 46px; font-size: 0; justify-content: center; border-bottom: 1px solid #b7b7b3; }
+  nav [aria-pressed="true"]::after { display: none; }
+  small { width: auto; }
+  .bar { font-size: 10px; gap: 7px; }
+  section { margin-top: 26px; }
+  section p { font-size: 20px; margin-top: 20px; }
+  footer { font-size: 11px; }
+}
