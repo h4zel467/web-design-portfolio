@@ -17,12 +17,16 @@ Extract the archive and open semester/index.html in a modern browser. Keep the i
 
 The site opens on HW5 to show the completed Annaki homepage. Select 01 to start chronologically. The previews are still images of the coursework. The original websites are separate projects.
 
-## Source and implementation
+## Source and Implementation
 
-index.html contains the page structure, style.css defines typography and responsive layouts, and script.js pairs the seven project descriptions with local images. The images directory contains browser captures of the submitted coursework files and a crop of the HW4 desktop Figma export. The HW6 screenshot uses a fallback font because the external font was offline. Original artwork and brand imagery visible in screenshots belong to their respective creators. Annaki is an unofficial fan project based on Nintendo's Splatoon series.
+The website is built with HTML, CSS Grid, and JavaScript.
+All project previews are based on my coursework from this semester.
 
-Codex assisted with source review, screenshot preparation, writing, implementation, testing and documentation. See PROMPT_LOG.md and FEATURES.md for the process and feature checklist.
+Annaki is an unofficial fan project inspired by Nintendo's Splatoon series.
 
-## Testing and publishing
+This project was developed with assistance from OpenAI Codex.
 
-Local Chromium tests covered all seven selections, comparison switches, navigation wraparound and page width at 320, 390, 768 and 1440 pixels. For i6, upload the semester folder with paths intact. Check the public index.html URL and submit it alongside the ZIP.
+## Testing
+
+The website was tested in Chromium across four viewport widths:
+320px, 390px, 768px, and 1440px.
